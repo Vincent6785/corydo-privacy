@@ -28,7 +28,7 @@
   h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
   p, li { color: var(--fg); }
   .muted { color: var(--muted); font-size: .95rem; }
-  nav { margin: 1rem 0 2rem; display: flex; gap: 1rem; }
+  nav { margin: 1rem 0 2rem; display: flex; flex-wrap: wrap; gap: 1rem; }
   nav a, a { color: var(--accent); }
   section + section { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 2rem; }
   ul { padding-left: 1.2rem; }
@@ -36,11 +36,11 @@
 </head>
 <body>
 <main>
-  <nav><a href="#fr" hreflang="fr">Français</a><a href="#en" hreflang="en">English</a></nav>
+  <nav><a href="#fr" hreflang="fr">Français</a><a href="#en" hreflang="en">English</a><a href="#de" hreflang="de">Deutsch</a><a href="#es" hreflang="es">Español</a><a href="#it" hreflang="it">Italiano</a><a href="#pt-BR" hreflang="pt-BR">Português (Brasil)</a></nav>
 
   <section id="fr" lang="fr">
     <h1>Corydo — Politique de confidentialité</h1>
-    <p class="muted">Dernière mise à jour : 26 novembre 2026</p>
+    <p class="muted">Dernière mise à jour : 5 décembre 2026</p>
 
     <p>Corydo est une application pour Android qui suit vos aquariums. Cette page explique quelles données l'application traite. En résumé : <strong>Corydo ne demande aucun compte, et ce que vous saisissez reste sur votre téléphone. L'application peut afficher des publicités fournies par Google AdMob et propose un achat pour les retirer ; elle n'envoie de rapports d'erreur que si vous les acceptez.</strong></p>
 
@@ -48,10 +48,10 @@
     <p>Corydo est publié par Vincent Calmes-Portier. Contact : <a href="mailto:repro-vca@proton.me">repro-vca@proton.me</a>.</p>
 
     <h2>Données enregistrées sur votre téléphone</h2>
-    <p>Vos aquariums, mesures, plages cibles, notes, photos et réglages sont enregistrés <strong>uniquement sur votre appareil</strong>. Ils n'en sortent que si vous exportez vous-même une sauvegarde, vos mesures ou vos dépenses, à l'emplacement de votre choix : l'application n'a ni compte, ni synchronisation, ni sauvegarde dans le cloud. Ils sont supprimés quand vous désinstallez l'application ou effacez ses données dans les paramètres d'Android.</p>
+    <p>Vos aquariums, mesures, plages cibles, tâches, habitants, équipement, journal, dépenses, notes, photos et réglages sont enregistrés <strong>uniquement sur votre appareil</strong>. Ils n'en sortent que si vous exportez vous-même une sauvegarde, vos mesures ou vos dépenses, à l'emplacement de votre choix : l'application n'a ni compte, ni synchronisation, ni sauvegarde dans le cloud. Ils sont supprimés quand vous désinstallez l'application ou effacez ses données dans les paramètres d'Android.</p>
 
     <h2>Publicité</h2>
-    <p>Corydo affiche des publicités fournies par Google AdMob, sauf tant que le pass est actif : pendant les trois jours qui suivent l'installation, pendant 24 heures après chaque publicité que vous choisissez de regarder, et pour toujours après l'achat du pass. Si vous utilisiez Corydo avant la version 1.2.0, la première avec publicité, le pass est actif pour toujours. Tant que le pass est actif, l'application ne démarre pas le composant publicitaire et ne demande aucune publicité.</p>
+    <p>Corydo affiche des publicités fournies par Google AdMob, sauf tant que le pass est actif : pendant trois jours à partir de la première ouverture de Corydo, pendant 24 heures de plus après chaque publicité que vous choisissez de regarder (jusqu'à 7 jours d'avance), et pour toujours après l'achat du pass. Si vous utilisiez Corydo avant la version 1.2.0, la première avec publicité, le pass est actif pour toujours. Tant que le pass est actif, l'application ne démarre pas le composant publicitaire et ne demande aucune publicité. Si votre choix vous a déjà été demandé, l'application le relit tout de même auprès de Google à chaque lancement, pour que vous puissiez le modifier : votre adresse IP est alors transmise à Google.</p>
     <p>Quand une publicité est demandée, le composant publicitaire de Google (SDK Google Mobile Ads) collecte et envoie à Google :</p>
     <ul>
       <li>l'adresse IP de l'appareil, dont une position approximative peut être déduite ;</li>
@@ -75,8 +75,11 @@
     </ul>
     <p>Un rapport ne contient ni votre nom, ni vos aquariums, notes, mesures ou photos, ni votre position, ni capture d'écran. L'application retire de chaque rapport l'utilisateur, l'identifiant d'installation et l'identifiant d'appareil que le SDK y met d'office.</p>
     <p><strong>Pourquoi :</strong> seulement pour trouver et corriger les erreurs de l'application. Les rapports ne sont ni vendus, ni partagés, ni utilisés pour la publicité ou pour suivre les utilisateurs. Base légale : votre consentement (RGPD, article 6.1.a), demandé avant tout envoi.</p>
-    <p><strong>Où et combien de temps :</strong> les rapports partent chiffrés (HTTPS) chez Sentry (Functional Software, Inc.), un service de suivi des erreurs, dans sa région de données de l'Union européenne (Allemagne). Votre adresse IP sert à la connexion mais n'est ni transmise dans le rapport ni conservée, et aucune localisation n'en est déduite. Sentry garde les rapports environ 30 jours, la durée de conservation de son offre gratuite au moment de l'écriture, puis les efface. Cette durée dépend de Sentry et peut changer.</p>
+    <p><strong>Où et combien de temps :</strong> les rapports partent chiffrés (HTTPS) chez Sentry (Functional Software, Inc.), un service de suivi des erreurs, dans sa région de données de l'Union européenne (Allemagne). Votre adresse IP sert à la connexion mais n'est ni transmise dans le rapport ni conservée, et aucune localisation n'en est déduite. Sentry garde les rapports environ 30 jours, la durée de conservation de son offre gratuite à la date de rédaction, puis les efface. Cette durée dépend de Sentry et peut changer.</p>
     <p><strong>Changer d'avis :</strong> à tout moment, dans « Réglages », section « À propos », « Rapports d'erreur ». Plus rien ne part dès que l'interrupteur est éteint. Les rapports déjà envoyés s'effacent à la fin de leur durée de conservation ; ils ne portent pas d'identifiant qui permette de retrouver les vôtres, mais vous pouvez écrire au contact ci-dessus.</p>
+
+    <h2>Signalements par e-mail</h2>
+    <p>« Signaler un problème » ouvre votre messagerie avec un brouillon qui contient la version de l'application, la version d'Android et la langue. L'application n'envoie rien elle-même : vous relisez le brouillon, le modifiez et l'envoyez si vous le souhaitez. Nous recevons alors votre adresse e-mail et ce que vous avez écrit, par notre messagerie, Proton. Ils servent seulement à traiter votre signalement et à vous répondre, et sont effacés un an après notre dernier échange, ou plus tôt sur demande. Base légale : notre intérêt légitime à vous répondre et à corriger l'application (RGPD, article 6.1.f).</p>
 
     <h2>Permissions</h2>
     <p>Corydo déclare les permissions suivantes :</p>
@@ -84,7 +87,7 @@
       <li>Internet et l'état de la connexion, pour les publicités, l'achat du pass et les rapports d'erreur si vous les avez acceptés ;</li>
       <li>les notifications, pour les rappels d'entretien que vous activez ;</li>
       <li>le démarrage du téléphone, pour reprogrammer ces rappels après un redémarrage ;</li>
-      <li>l'identifiant publicitaire, la mesure et les thèmes publicitaires d'Android, ajoutés par le composant publicitaire de Google ;</li>
+      <li>l'identifiant publicitaire, la mesure publicitaire et les thèmes publicitaires d'Android, ajoutés par le composant publicitaire de Google ;</li>
       <li>le maintien en éveil et le service de premier plan, pour les tâches de fond de ce composant ;</li>
       <li>la facturation Google Play, pour l'achat du pass.</li>
     </ul>
@@ -102,7 +105,7 @@
 
   <section id="en" lang="en">
     <h1>Corydo — Privacy policy</h1>
-    <p class="muted">Last updated: 26 November 2026</p>
+    <p class="muted">Last updated: 5 December 2026</p>
 
     <p>Corydo is an Android app that keeps track of your aquariums. This page explains what data the app handles. In short: <strong>Corydo asks for no account, and what you enter stays on your phone. The app may show ads provided by Google AdMob and offers a purchase to remove them; it sends error reports only if you agree to them.</strong></p>
 
@@ -110,10 +113,10 @@
     <p>Corydo is published by Vincent Calmes-Portier. Contact: <a href="mailto:repro-vca@proton.me">repro-vca@proton.me</a>.</p>
 
     <h2>Data stored on your phone</h2>
-    <p>Your aquariums, measurements, target ranges, notes, photos and settings are stored <strong>only on your device</strong>. They leave it only if you export a backup, your measurements or your expenses yourself, to a location you choose: the app has no account, no synchronisation and no cloud backup. They are deleted when you uninstall the app or clear its data in Android settings.</p>
+    <p>Your aquariums, measurements, target ranges, tasks, inhabitants, equipment, journal, expenses, notes, photos and settings are stored <strong>only on your device</strong>. They leave it only if you export a backup, your measurements or your expenses yourself, to a location you choose: the app has no account, no synchronisation and no cloud backup. They are deleted when you uninstall the app or clear its data in Android settings.</p>
 
     <h2>Advertising</h2>
-    <p>Corydo shows ads provided by Google AdMob, except while the pass is active: during the three days after installation, for 24 hours after each ad you choose to watch, and for good once the pass is purchased. If you were using Corydo before version 1.2.0, the first one with ads, the pass is active for good. While the pass is active, the app does not start the advertising component and requests no ads.</p>
+    <p>Corydo shows ads provided by Google AdMob, except while the pass is active: for three days from the first time you open Corydo, for 24 more hours after each ad you choose to watch (up to 7 days ahead), and for good once the pass is purchased. If you were using Corydo before version 1.2.0, the first one with ads, the pass is active for good. While the pass is active, the app does not start the advertising component and requests no ads. If you have already been asked for your choice, the app still checks it with Google at each launch, so that you can change it: this sends your IP address to Google.</p>
     <p>When an ad is requested, Google's advertising component (Google Mobile Ads SDK) collects and sends to Google:</p>
     <ul>
       <li>the device's IP address, from which an approximate location may be derived;</li>
@@ -137,8 +140,11 @@
     </ul>
     <p>A report contains neither your name, nor your aquariums, notes, measurements or photos, nor your location, nor any screenshot. The app removes from every report the user, the installation ID and the device ID the SDK adds by default.</p>
     <p><strong>Why:</strong> only to find and fix the app's errors. Reports are not sold, shared, or used for advertising or tracking. Legal basis: your consent (GDPR, article 6.1.a), asked before anything is sent.</p>
-    <p><strong>Where and how long:</strong> reports are sent encrypted (HTTPS) to Sentry (Functional Software, Inc.), an error tracking service, in its European Union data region (Germany). Your IP address is used for the connection but is neither sent in the report nor stored, and no location is derived from it. Sentry keeps reports for about 30 days, the retention of its free plan at the time of writing, then deletes them. This period is set by Sentry and may change.</p>
-    <p><strong>Changing your mind:</strong> at any time, in "Settings", "About" section, "Error reports". Nothing more is sent once the switch is off. Reports already sent are deleted at the end of their retention period; they carry no ID that would let us find yours, but you may write to the contact above.</p>
+    <p><strong>Where and how long:</strong> reports are sent encrypted (HTTPS) to Sentry (Functional Software, Inc.), an error tracking service, in its European Union data region (Germany). Your IP address is used for the connection but is neither sent in the report nor stored, and no location is derived from it. Sentry keeps reports for about 30 days, the retention period of its free plan at the time of writing, then deletes them. This period is set by Sentry and may change.</p>
+    <p><strong>Changing your mind:</strong> at any time, in “Settings”, “About” section, “Error reports”. Nothing more is sent once the switch is off. Reports already sent are deleted at the end of their retention period; they carry no ID that would let us find yours, but you may write to the contact above.</p>
+
+    <h2>Problem reports by email</h2>
+    <p>“Report a problem” opens your mail app with a draft containing the app version, the Android version and the language. The app sends nothing itself: you review the draft, edit it and send it if you wish. We then receive your email address and what you wrote, through our mail provider, Proton. They are used only to handle your report and reply to you, and are deleted one year after our last exchange, or earlier on request. Legal basis: our legitimate interest in answering you and fixing the app (GDPR, article 6.1.f).</p>
 
     <h2>Permissions</h2>
     <p>Corydo declares the following permissions:</p>
@@ -160,6 +166,266 @@
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version will be published on this page with its update date.</p>
+  </section>
+
+  <section id="de" lang="de">
+    <h1>Corydo — Datenschutzerklärung</h1>
+    <p class="muted">Zuletzt aktualisiert: 5. Dezember 2026</p>
+
+    <p>Corydo ist eine Android-App, die deine Aquarien im Blick behält. Diese Seite erklärt, welche Daten die App verarbeitet. Kurz gesagt: <strong>Corydo verlangt kein Konto, und was du eingibst, bleibt auf deinem Telefon. Die App kann von Google AdMob bereitgestellte Werbung anzeigen und bietet einen Kauf an, um sie zu entfernen; sie sendet Fehlerberichte nur, wenn du ihnen zustimmst.</strong></p>
+
+    <h2>Herausgeber</h2>
+    <p>Corydo wird von Vincent Calmes-Portier herausgegeben. Kontakt: <a href="mailto:repro-vca@proton.me">repro-vca@proton.me</a>.</p>
+
+    <h2>Auf deinem Telefon gespeicherte Daten</h2>
+    <p>Deine Aquarien, Messwerte, Zielbereiche, Aufgaben, Bewohner, Technik, Tagebuch, Ausgaben, Notizen, Fotos und Einstellungen werden <strong>ausschließlich auf deinem Gerät</strong> gespeichert. Sie verlassen es nur, wenn du selbst eine Sicherung, deine Messwerte oder deine Ausgaben an einen Ort deiner Wahl exportierst: Die App hat kein Konto, keine Synchronisierung und keine Cloud-Sicherung. Sie werden gelöscht, wenn du die App deinstallierst oder ihre Daten in den Android-Einstellungen löschst.</p>
+
+    <h2>Werbung</h2>
+    <p>Corydo zeigt von Google AdMob bereitgestellte Werbung an, außer solange der Pass aktiv ist: drei Tage lang ab dem ersten Öffnen von Corydo, 24 Stunden länger nach jeder Werbung, die du freiwillig ansiehst (bis zu 7 Tage im Voraus), und dauerhaft nach dem Kauf des Passes. Wenn du Corydo schon vor Version 1.2.0, der ersten mit Werbung, genutzt hast, ist der Pass dauerhaft aktiv. Solange der Pass aktiv ist, startet die App die Werbekomponente nicht und fordert keine Werbung an. Wenn du bereits nach deiner Entscheidung gefragt wurdest, ruft die App sie trotzdem bei jedem Start bei Google ab, damit du sie ändern kannst: Dabei wird deine IP-Adresse an Google übermittelt.</p>
+    <p>Wenn eine Werbung angefordert wird, erfasst die Werbekomponente von Google (Google Mobile Ads SDK) folgende Daten und sendet sie an Google:</p>
+    <ul>
+      <li>die IP-Adresse des Geräts, aus der ein ungefährer Standort abgeleitet werden kann;</li>
+      <li>die Android-Werbe-ID und andere Kennungen des Geräts oder der App;</li>
+      <li>deine Interaktionen mit der App und der Werbung (Start, Einblendungen, Antippen);</li>
+      <li>Diagnose- und Leistungsdaten.</li>
+    </ul>
+    <p>Diese Komponente erhält nichts von dem, was du in Corydo eingibst: keine Aquarien, Messwerte, Notizen, Fotos oder Ausgaben.</p>
+    <p>Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz fragt dich eine Meldung von Google vor der ersten Werbung nach deiner Wahl. Du kannst sie jederzeit unter „Einstellungen“, „Corydo-Pass“, „Datenschutzoptionen für Werbung“ ändern und deine Werbe-ID in den Android-Einstellungen zurücksetzen oder löschen. Rechtsgrundlage: deine Einwilligung (DSGVO, Artikel 6 Absatz 1 Buchstabe a). Google verarbeitet diese Daten nach eigenen Regeln, die unter <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> beschrieben sind.</p>
+
+    <h2>Kauf des Passes</h2>
+    <p>Der Pass wird über Google Play gekauft. Corydo erhält weder deinen Namen noch deine E-Mail-Adresse noch dein Zahlungsmittel: Google Play teilt der App nur mit, ob der Pass mit dem Google-Konto des Telefons gekauft wurde, und die App speichert nur diese Antwort. Google verarbeitet die Zahlung nach seinen eigenen Datenschutzregeln.</p>
+
+    <h2>Fehlerberichte (optional)</h2>
+    <p>Beim ersten Start fragt die App, ob sie Fehlerberichte senden darf. <strong>Es wird nichts gesendet, solange du nicht zugestimmt hast.</strong> Wenn du zustimmst, sendet die App einen Bericht, wenn ein Fehler auftritt. Ein Bericht enthält:</p>
+    <ul>
+      <li>den Fehler und die Stelle im Code der App, an der er aufgetreten ist (Aufrufliste);</li>
+      <li>die letzten technischen Ereignisse der App vor dem Fehler (höchstens 20);</li>
+      <li>die App-Version und ob es sich um einen Test- oder einen Release-Build handelt;</li>
+      <li>die technischen Daten des Telefons, die das Sentry SDK hinzufügt: Modell, Architektur, Speicher, Android-Version, Sprache und Zeitzone.</li>
+    </ul>
+    <p>Ein Bericht enthält weder deinen Namen noch deine Aquarien, Notizen, Messwerte oder Fotos, weder deinen Standort noch einen Screenshot. Die App entfernt aus jedem Bericht den Nutzer, die Installations-ID und die Geräte-ID, die das SDK standardmäßig hinzufügt.</p>
+    <p><strong>Warum:</strong> Nur um die Fehler der App zu finden und zu beheben. Berichte werden weder verkauft noch weitergegeben noch für Werbung oder Tracking verwendet. Rechtsgrundlage: deine Einwilligung (DSGVO, Artikel 6 Absatz 1 Buchstabe a), die eingeholt wird, bevor etwas gesendet wird.</p>
+    <p><strong>Wo und wie lange:</strong> Die Berichte werden verschlüsselt (HTTPS) an Sentry (Functional Software, Inc.), einen Dienst zur Fehlerverfolgung, in dessen Datenregion in der Europäischen Union (Deutschland) gesendet. Deine IP-Adresse wird für die Verbindung verwendet, aber weder im Bericht übermittelt noch gespeichert, und es wird kein Standort daraus abgeleitet. Sentry bewahrt die Berichte etwa 30 Tage auf – die Aufbewahrungsdauer seines kostenlosen Tarifs zum Zeitpunkt der Abfassung – und löscht sie dann. Diese Dauer wird von Sentry festgelegt und kann sich ändern.</p>
+    <p><strong>Entscheidung ändern:</strong> Jederzeit unter „Einstellungen“, Abschnitt „Über die App“, „Fehlerberichte“. Sobald der Schalter aus ist, wird nichts mehr gesendet. Bereits gesendete Berichte werden am Ende ihrer Aufbewahrungsdauer gelöscht; sie enthalten keine ID, mit der wir deine finden könnten, aber du kannst an den oben genannten Kontakt schreiben.</p>
+
+    <h2>Meldungen per E-Mail</h2>
+    <p>„Problem melden“ öffnet deine E-Mail-App mit einem Entwurf, der die App-Version, die Android-Version und die Sprache enthält. Die App selbst sendet nichts: Du liest den Entwurf, änderst ihn und sendest ihn, wenn du möchtest. Wir erhalten dann deine E-Mail-Adresse und das, was du geschrieben hast, über unseren E-Mail-Anbieter Proton. Sie werden nur verwendet, um deine Meldung zu bearbeiten und dir zu antworten, und werden ein Jahr nach unserem letzten Austausch gelöscht, auf Anfrage auch früher. Rechtsgrundlage: unser berechtigtes Interesse daran, dir zu antworten und Fehler der App zu beheben (DSGVO, Artikel 6 Absatz 1 Buchstabe f).</p>
+
+    <h2>Berechtigungen</h2>
+    <p>Corydo deklariert die folgenden Berechtigungen:</p>
+    <ul>
+      <li>Internet und Netzwerkstatus, für die Werbung, den Kauf des Passes und die Fehlerberichte, wenn du ihnen zugestimmt hast;</li>
+      <li>Benachrichtigungen, für die Pflege-Erinnerungen, die du einschaltest;</li>
+      <li>Start des Telefons, um diese Erinnerungen nach einem Neustart neu zu planen;</li>
+      <li>Werbe-ID, Werbemessung und Werbethemen von Android, hinzugefügt durch die Werbekomponente von Google;</li>
+      <li>Wachhalten des Geräts und Vordergrunddienst, für die Hintergrundaufgaben dieser Komponente;</li>
+      <li>Google-Play-Abrechnung, für den Kauf des Passes.</li>
+    </ul>
+    <p>Erinnerungen werden auf dem Telefon berechnet, ohne jede Verbindung. Fotos werden über die eigenen Bildschirme von Android ausgewählt oder aufgenommen, ohne jede Berechtigung.</p>
+
+    <h2>Google Play</h2>
+    <p>Corydo wird über Google Play vertrieben. Google kann Daten im Zusammenhang mit Downloads und der Nutzung seiner Dienste gemäß seiner eigenen <a href="https://policies.google.com/privacy">Datenschutzerklärung</a> verarbeiten. Google kann dem Herausgeber außerdem anonyme, zusammengefasste Statistiken (Anzahl der Installationen, Abstürze) bereitstellen; diese werden von Google erhoben, nicht von der App.</p>
+
+    <h2>Kinder</h2>
+    <p>Corydo richtet sich nicht an Kinder und fragt keine persönlichen Informationen ab. Die optionalen Fehlerberichte enthalten keine Daten, mit denen ein Nutzer identifiziert werden könnte. Werbung wird von Google gemäß den oben beschriebenen Wahlmöglichkeiten bereitgestellt.</p>
+
+    <h2>Änderungen</h2>
+    <p>Wenn sich diese Datenschutzerklärung ändert, wird die neue Fassung mit ihrem Aktualisierungsdatum auf dieser Seite veröffentlicht.</p>
+  </section>
+
+  <section id="es" lang="es">
+    <h1>Corydo — Política de privacidad</h1>
+    <p class="muted">Última actualización: 5 de diciembre de 2026</p>
+
+    <p>Corydo es una aplicación para Android que hace el seguimiento de tus acuarios. Esta página explica qué datos trata la aplicación. En resumen: <strong>Corydo no pide ninguna cuenta, y lo que introduces se queda en tu teléfono. La aplicación puede mostrar anuncios proporcionados por Google AdMob y ofrece una compra para quitarlos; solo envía informes de errores si los aceptas.</strong></p>
+
+    <h2>Editor</h2>
+    <p>Corydo está publicado por Vincent Calmes-Portier. Contacto: <a href="mailto:repro-vca@proton.me">repro-vca@proton.me</a>.</p>
+
+    <h2>Datos guardados en tu teléfono</h2>
+    <p>Tus acuarios, mediciones, rangos objetivo, tareas, habitantes, equipamiento, diario, gastos, notas, fotos y ajustes se guardan <strong>solo en tu dispositivo</strong>. Únicamente salen de él si tú exportas una copia de seguridad, tus mediciones o tus gastos a la ubicación que elijas: la aplicación no tiene cuenta, ni sincronización, ni copia de seguridad en la nube. Se eliminan cuando desinstalas la aplicación o borras sus datos en los ajustes de Android.</p>
+
+    <h2>Publicidad</h2>
+    <p>Corydo muestra anuncios proporcionados por Google AdMob, excepto mientras el pase está activo: durante tres días desde la primera vez que abres Corydo, durante 24 horas más después de cada anuncio que eliges ver (hasta 7 días por adelantado) y para siempre una vez comprado el pase. Si usabas Corydo antes de la versión 1.2.0, la primera con anuncios, el pase está activo para siempre. Mientras el pase está activo, la aplicación no inicia el componente publicitario ni solicita ningún anuncio. Si ya se te ha pedido tu elección, la aplicación la consulta de todos modos con Google en cada inicio, para que puedas cambiarla: así se envía tu dirección IP a Google.</p>
+    <p>Cuando se solicita un anuncio, el componente publicitario de Google (SDK Google Mobile Ads) recopila y envía a Google:</p>
+    <ul>
+      <li>la dirección IP del dispositivo, a partir de la cual se puede deducir una ubicación aproximada;</li>
+      <li>el ID de publicidad de Android y otros identificadores del dispositivo o de la aplicación;</li>
+      <li>tus interacciones con la aplicación y los anuncios (inicio, visualizaciones, toques);</li>
+      <li>datos de diagnóstico y de rendimiento.</li>
+    </ul>
+    <p>Este componente no recibe nada de lo que introduces en Corydo: ni acuarios, ni mediciones, ni notas, ni fotos, ni gastos.</p>
+    <p>En el Espacio Económico Europeo, el Reino Unido y Suiza, un mensaje de Google te pide tu elección antes del primer anuncio. Puedes cambiarla en cualquier momento en “Ajustes”, “Pase Corydo”, “Opciones de privacidad de los anuncios”, y restablecer o eliminar tu ID de publicidad en los ajustes de Android. Base jurídica: tu consentimiento (RGPD, artículo 6.1.a). Google trata estos datos según sus propias normas, descritas en <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+    <h2>Compra del pase</h2>
+    <p>El pase se compra a través de Google Play. Corydo no recibe ni tu nombre, ni tu dirección de correo electrónico, ni tu método de pago: Google Play solo le indica si el pase se compró con la cuenta de Google del teléfono, y la aplicación guarda únicamente esa respuesta. Google trata el pago según sus propias normas de privacidad.</p>
+
+    <h2>Informes de errores (opcionales)</h2>
+    <p>En el primer inicio, la aplicación pregunta si puede enviar informes de errores. <strong>No se envía nada mientras no aceptes.</strong> Si aceptas, la aplicación envía un informe cuando se produce un error. Un informe contiene:</p>
+    <ul>
+      <li>el error y el lugar del código de la aplicación donde ocurrió (pila de llamadas);</li>
+      <li>los últimos eventos técnicos de la aplicación antes del error (20 como máximo);</li>
+      <li>la versión de la aplicación y si se trata de una compilación de prueba o de publicación;</li>
+      <li>los datos técnicos del teléfono, añadidos por el SDK de Sentry: modelo, arquitectura, memoria, versión de Android, idioma y zona horaria.</li>
+    </ul>
+    <p>Un informe no contiene ni tu nombre, ni tus acuarios, notas, mediciones o fotos, ni tu ubicación, ni ninguna captura de pantalla. La aplicación elimina de cada informe el usuario, el identificador de instalación y el identificador de dispositivo que el SDK añade por defecto.</p>
+    <p><strong>Por qué:</strong> solo para encontrar y corregir los errores de la aplicación. Los informes no se venden, ni se comparten, ni se usan para publicidad o seguimiento. Base jurídica: tu consentimiento (RGPD, artículo 6.1.a), solicitado antes de cualquier envío.</p>
+    <p><strong>Dónde y cuánto tiempo:</strong> los informes se envían cifrados (HTTPS) a Sentry (Functional Software, Inc.), un servicio de seguimiento de errores, en su región de datos de la Unión Europea (Alemania). Tu dirección IP se usa para la conexión, pero no se envía en el informe ni se guarda, y no se deduce de ella ninguna ubicación. Sentry conserva los informes unos 30 días, el plazo de conservación de su plan gratuito en el momento de escribir este texto, y después los elimina. Este plazo lo fija Sentry y puede cambiar.</p>
+    <p><strong>Cambiar de opinión:</strong> en cualquier momento, en “Ajustes”, sección “Acerca de”, “Informes de errores”. No se envía nada más una vez desactivado el interruptor. Los informes ya enviados se eliminan al final de su plazo de conservación; no llevan ningún identificador que nos permita encontrar los tuyos, pero puedes escribir al contacto indicado más arriba.</p>
+
+    <h2>Avisos por correo electrónico</h2>
+    <p>“Informar de un problema” abre tu aplicación de correo con un borrador que contiene la versión de la aplicación, la versión de Android y el idioma. La aplicación no envía nada por sí misma: lees el borrador, lo modificas y lo envías si lo deseas. Entonces recibimos tu dirección de correo electrónico y lo que has escrito, a través de nuestro proveedor de correo, Proton. Se usan únicamente para tramitar tu aviso y responderte, y se eliminan un año después de nuestro último intercambio, o antes si lo solicitas. Base jurídica: nuestro interés legítimo en responderte y corregir la aplicación (RGPD, artículo 6.1.f).</p>
+
+    <h2>Permisos</h2>
+    <p>Corydo declara los siguientes permisos:</p>
+    <ul>
+      <li>Internet y estado de la red, para los anuncios, la compra del pase y los informes de errores si los aceptaste;</li>
+      <li>notificaciones, para los recordatorios de mantenimiento que actives;</li>
+      <li>inicio del teléfono, para volver a programar esos recordatorios después de un reinicio;</li>
+      <li>ID de publicidad, medición de anuncios y temas publicitarios de Android, añadidos por el componente publicitario de Google;</li>
+      <li>bloqueo de activación y servicio en primer plano, para las tareas en segundo plano de ese componente;</li>
+      <li>facturación de Google Play, para la compra del pase.</li>
+    </ul>
+    <p>Los recordatorios se calculan en el teléfono, sin ninguna conexión. Las fotos se eligen o se toman mediante las propias pantallas de Android, sin ningún permiso.</p>
+
+    <h2>Google Play</h2>
+    <p>Corydo se distribuye a través de Google Play. Google puede tratar datos relacionados con las descargas y con el uso de sus servicios según su propia <a href="https://policies.google.com/privacy">política de privacidad</a>. Google también puede proporcionar al editor estadísticas anónimas y agregadas (número de instalaciones, fallos); estas las recopila Google, no la aplicación.</p>
+
+    <h2>Niños</h2>
+    <p>Corydo no está dirigido a los niños y no pide ninguna información personal. Los informes de errores, opcionales, no contienen ningún dato que permita identificar a un usuario. Los anuncios los proporciona Google según las opciones descritas más arriba.</p>
+
+    <h2>Cambios</h2>
+    <p>Si esta política cambia, la nueva versión se publicará en esta página con su fecha de actualización.</p>
+  </section>
+
+  <section id="it" lang="it">
+    <h1>Corydo — Informativa sulla privacy</h1>
+    <p class="muted">Ultimo aggiornamento: 5 dicembre 2026</p>
+
+    <p>Corydo è un'app Android che tiene traccia dei tuoi acquari. Questa pagina spiega quali dati tratta l'app. In breve: <strong>Corydo non richiede alcun account e ciò che inserisci resta sul tuo telefono. L'app può mostrare annunci forniti da Google AdMob e propone un acquisto per rimuoverli; invia rapporti sugli errori solo se li accetti.</strong></p>
+
+    <h2>Editore</h2>
+    <p>Corydo è pubblicata da Vincent Calmes-Portier. Contatto: <a href="mailto:repro-vca@proton.me">repro-vca@proton.me</a>.</p>
+
+    <h2>Dati memorizzati sul tuo telefono</h2>
+    <p>I tuoi acquari, le misurazioni, gli intervalli ideali, le attività, gli abitanti, l'attrezzatura, il diario, le spese, le note, le foto e le impostazioni sono memorizzati <strong>solo sul tuo dispositivo</strong>. Ne escono solo se sei tu a esportare un backup, le tue misurazioni o le tue spese, in una posizione a tua scelta: l'app non ha account, né sincronizzazione, né backup nel cloud. Vengono eliminati quando disinstalli l'app o ne cancelli i dati nelle impostazioni di Android.</p>
+
+    <h2>Pubblicità</h2>
+    <p>Corydo mostra annunci forniti da Google AdMob, tranne quando il pass è attivo: per tre giorni dalla prima apertura di Corydo, per altre 24 ore dopo ogni annuncio che scegli di guardare (fino a 7 giorni in anticipo) e per sempre dopo l'acquisto del pass. Se usavi Corydo prima della versione 1.2.0, la prima con annunci, il pass è attivo per sempre. Finché il pass è attivo, l'app non avvia il componente pubblicitario e non richiede alcun annuncio. Se ti è già stata chiesta la tua scelta, l'app la verifica comunque con Google a ogni avvio, così puoi modificarla: in questo modo il tuo indirizzo IP viene inviato a Google.</p>
+    <p>Quando viene richiesto un annuncio, il componente pubblicitario di Google (SDK Google Mobile Ads) raccoglie e invia a Google:</p>
+    <ul>
+      <li>l'indirizzo IP del dispositivo, dal quale si può ricavare una posizione approssimativa;</li>
+      <li>l'ID pubblicità di Android e altri identificatori del dispositivo o dell'app;</li>
+      <li>le tue interazioni con l'app e con gli annunci (avvio, visualizzazioni, tocchi);</li>
+      <li>dati diagnostici e sulle prestazioni.</li>
+    </ul>
+    <p>Questo componente non riceve nulla di ciò che inserisci in Corydo: né acquari, né misurazioni, né note, né foto, né spese.</p>
+    <p>Nello Spazio economico europeo, nel Regno Unito e in Svizzera, un messaggio di Google ti chiede di scegliere prima del primo annuncio. Puoi modificare la scelta in qualsiasi momento in “Impostazioni”, “Pass Corydo”, “Scelte sulla privacy degli annunci”, e reimpostare o eliminare il tuo ID pubblicità nelle impostazioni di Android. Base giuridica: il tuo consenso (GDPR, articolo 6.1.a). Google tratta questi dati secondo le proprie regole, descritte su <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+    <h2>Acquisto del pass</h2>
+    <p>Il pass si acquista tramite Google Play. Corydo non riceve né il tuo nome, né il tuo indirizzo e-mail, né il tuo metodo di pagamento: Google Play indica all'app soltanto se il pass è stato acquistato con l'account Google del telefono, e l'app memorizza solo questa risposta. Google tratta il pagamento secondo le proprie regole sulla privacy.</p>
+
+    <h2>Rapporti sugli errori (facoltativi)</h2>
+    <p>Al primo avvio, l'app chiede se può inviare rapporti sugli errori. <strong>Non viene inviato nulla finché non accetti.</strong> Se accetti, l'app invia un rapporto quando si verifica un errore. Un rapporto contiene:</p>
+    <ul>
+      <li>l'errore e il punto del codice dell'app in cui si è verificato (stack di chiamate);</li>
+      <li>gli ultimi eventi tecnici dell'app prima dell'errore (20 al massimo);</li>
+      <li>la versione dell'app e se si tratta di una build di test o di rilascio;</li>
+      <li>le caratteristiche tecniche del telefono, aggiunte dall'SDK Sentry: modello, architettura, memoria, versione di Android, lingua e fuso orario.</li>
+    </ul>
+    <p>Un rapporto non contiene né il tuo nome, né i tuoi acquari, le tue note, misurazioni o foto, né la tua posizione, né alcuno screenshot. L'app rimuove da ogni rapporto l'utente, l'ID di installazione e l'ID del dispositivo che l'SDK aggiunge per impostazione predefinita.</p>
+    <p><strong>Perché:</strong> solo per trovare e correggere gli errori dell'app. I rapporti non vengono venduti, condivisi o usati per la pubblicità o il tracciamento. Base giuridica: il tuo consenso (GDPR, articolo 6.1.a), chiesto prima di qualsiasi invio.</p>
+    <p><strong>Dove e per quanto tempo:</strong> i rapporti vengono inviati crittografati (HTTPS) a Sentry (Functional Software, Inc.), un servizio di monitoraggio degli errori, nella sua regione di dati dell'Unione europea (Germania). Il tuo indirizzo IP viene usato per la connessione, ma non viene né trasmesso nel rapporto né conservato, e da esso non viene ricavata alcuna posizione. Sentry conserva i rapporti per circa 30 giorni, la durata di conservazione del suo piano gratuito al momento della stesura, poi li elimina. Questo periodo è stabilito da Sentry e può cambiare.</p>
+    <p><strong>Cambiare idea:</strong> in qualsiasi momento, in “Impostazioni”, sezione “Informazioni”, “Rapporti sugli errori”. Una volta disattivato l'interruttore non viene più inviato nulla. I rapporti già inviati vengono eliminati al termine del loro periodo di conservazione; non contengono alcun ID che ci permetta di trovare i tuoi, ma puoi scrivere al contatto indicato qui sopra.</p>
+
+    <h2>Segnalazioni via e-mail</h2>
+    <p>“Segnala un problema” apre la tua app di posta con una bozza che contiene la versione dell'app, la versione di Android e la lingua. L'app non invia nulla da sola: leggi la bozza, la modifichi e la invii, se vuoi. Riceviamo allora il tuo indirizzo e-mail e ciò che hai scritto, tramite il nostro fornitore di posta, Proton. Vengono usati solo per gestire la tua segnalazione e risponderti, e vengono eliminati un anno dopo il nostro ultimo scambio, o prima su richiesta. Base giuridica: il nostro interesse legittimo a risponderti e a correggere l'app (GDPR, articolo 6.1.f).</p>
+
+    <h2>Autorizzazioni</h2>
+    <p>Corydo dichiara le seguenti autorizzazioni:</p>
+    <ul>
+      <li>Internet e stato della rete, per gli annunci, l'acquisto del pass e i rapporti sugli errori se li hai accettati;</li>
+      <li>notifiche, per i promemoria di manutenzione che attivi;</li>
+      <li>avvio del telefono, per riprogrammare questi promemoria dopo un riavvio;</li>
+      <li>ID pubblicità, misurazione degli annunci e argomenti pubblicitari di Android, aggiunti dal componente pubblicitario di Google;</li>
+      <li>blocco dello standby e servizio in primo piano, per le operazioni in background di questo componente;</li>
+      <li>fatturazione Google Play, per l'acquisto del pass.</li>
+    </ul>
+    <p>I promemoria vengono calcolati sul telefono, senza alcuna connessione. Le foto vengono scelte o scattate tramite le schermate di Android, senza alcuna autorizzazione.</p>
+
+    <h2>Google Play</h2>
+    <p>Corydo è distribuita tramite Google Play. Google può trattare dati relativi ai download e all'uso dei suoi servizi secondo la propria <a href="https://policies.google.com/privacy">informativa sulla privacy</a>. Google può inoltre fornire all'editore statistiche anonime e aggregate (numero di installazioni, arresti anomali); queste sono raccolte da Google, non dall'app.</p>
+
+    <h2>Bambini</h2>
+    <p>Corydo non è rivolta ai bambini e non richiede alcuna informazione personale. I rapporti sugli errori, facoltativi, non contengono dati che possano identificare un utente. Gli annunci sono forniti da Google secondo le scelte descritte sopra.</p>
+
+    <h2>Modifiche</h2>
+    <p>Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con la data di aggiornamento.</p>
+  </section>
+
+  <section id="pt-BR" lang="pt-BR">
+    <h1>Corydo — Política de privacidade</h1>
+    <p class="muted">Última atualização: 5 de dezembro de 2026</p>
+
+    <p>O Corydo é um app para Android que acompanha seus aquários. Esta página explica quais dados o app trata. Em resumo: <strong>O Corydo não pede nenhuma conta, e o que você digita fica no seu celular. O app pode exibir anúncios fornecidos pelo Google AdMob e oferece uma compra para removê-los; ele só envia relatórios de erro se você concordar com isso.</strong></p>
+
+    <h2>Responsável pela publicação</h2>
+    <p>O Corydo é publicado por Vincent Calmes-Portier. Contato: <a href="mailto:repro-vca@proton.me">repro-vca@proton.me</a>.</p>
+
+    <h2>Dados armazenados no seu celular</h2>
+    <p>Seus aquários, medições, faixas-alvo, tarefas, habitantes, equipamentos, diário, despesas, notas, fotos e configurações são armazenados <strong>somente no seu aparelho</strong>. Eles só saem dele se você mesmo exportar um backup, suas medições ou suas despesas, para um local que você escolher: o app não tem conta, nem sincronização, nem backup na nuvem. Eles são excluídos quando você desinstala o app ou limpa os dados dele nas configurações do Android.</p>
+
+    <h2>Publicidade</h2>
+    <p>O Corydo exibe anúncios fornecidos pelo Google AdMob, exceto enquanto o passe está ativo: por três dias a partir da primeira vez que você abre o Corydo, por mais 24 horas após cada anúncio que você escolhe assistir (até 7 dias de antecedência), e para sempre depois da compra do passe. Se você usava o Corydo antes da versão 1.2.0, a primeira com anúncios, o passe está ativo para sempre. Enquanto o passe está ativo, o app não inicia o componente de publicidade e não solicita nenhum anúncio. Se a sua escolha já foi solicitada, o app ainda a consulta junto ao Google a cada abertura, para que você possa alterá-la: isso envia seu endereço IP ao Google.</p>
+    <p>Quando um anúncio é solicitado, o componente de publicidade do Google (SDK Google Mobile Ads) coleta e envia ao Google:</p>
+    <ul>
+      <li>o endereço IP do aparelho, a partir do qual uma localização aproximada pode ser deduzida;</li>
+      <li>o ID de publicidade do Android e outros identificadores do aparelho ou do app;</li>
+      <li>suas interações com o app e os anúncios (abertura, visualizações, toques);</li>
+      <li>dados de diagnóstico e de desempenho.</li>
+    </ul>
+    <p>Esse componente não recebe nada do que você digita no Corydo: nem aquários, nem medições, nem notas, nem fotos, nem despesas.</p>
+    <p>No Espaço Econômico Europeu, no Reino Unido e na Suíça, uma mensagem do Google pede sua escolha antes do primeiro anúncio. Você pode alterá-la a qualquer momento em “Configurações”, “Passe Corydo”, “Opções de privacidade dos anúncios”, e redefinir ou excluir seu ID de publicidade nas configurações do Android. Base legal: seu consentimento (RGPD, artigo 6.1.a). O Google trata esses dados segundo as próprias regras, descritas em <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+    <h2>Compra do passe</h2>
+    <p>O passe é comprado pelo Google Play. O Corydo não recebe nem seu nome, nem seu endereço de e-mail, nem sua forma de pagamento: o Google Play apenas informa a ele se o passe foi comprado com a conta do Google do celular, e o app armazena somente essa resposta. O Google processa o pagamento segundo as próprias regras de privacidade.</p>
+
+    <h2>Relatórios de erro (opcionais)</h2>
+    <p>Na primeira abertura, o app pergunta se pode enviar relatórios de erro. <strong>Nada é enviado até que você concorde.</strong> Se você concordar, o app envia um relatório quando ocorre um erro. Um relatório contém:</p>
+    <ul>
+      <li>o erro e o ponto do código do app em que ele ocorreu (pilha de chamadas);</li>
+      <li>os últimos eventos técnicos do app antes do erro (20 no máximo);</li>
+      <li>a versão do app e se é um build de teste ou de lançamento;</li>
+      <li>os dados técnicos do celular, adicionados pelo SDK do Sentry: modelo, arquitetura, memória, versão do Android, idioma e fuso horário.</li>
+    </ul>
+    <p>Um relatório não contém nem seu nome, nem seus aquários, notas, medições ou fotos, nem sua localização, nem nenhuma captura de tela. O app remove de cada relatório o usuário, o ID de instalação e o ID do aparelho que o SDK adiciona por padrão.</p>
+    <p><strong>Por quê:</strong> somente para encontrar e corrigir os erros do app. Os relatórios não são vendidos, compartilhados nem usados para publicidade ou rastreamento. Base legal: seu consentimento (RGPD, artigo 6.1.a), pedido antes de qualquer envio.</p>
+    <p><strong>Onde e por quanto tempo:</strong> os relatórios são enviados criptografados (HTTPS) ao Sentry (Functional Software, Inc.), um serviço de monitoramento de erros, na região de dados dele na União Europeia (Alemanha). Seu endereço IP é usado para a conexão, mas não é enviado no relatório nem armazenado, e nenhuma localização é deduzida dele. O Sentry guarda os relatórios por cerca de 30 dias, o prazo de retenção do plano gratuito dele no momento em que este texto foi escrito, e depois os exclui. Esse prazo é definido pelo Sentry e pode mudar.</p>
+    <p><strong>Mudar de ideia:</strong> a qualquer momento, em “Configurações”, seção “Sobre”, “Relatórios de erro”. Nada mais é enviado depois que a opção é desativada. Os relatórios já enviados são excluídos ao fim do prazo de retenção; eles não trazem nenhum ID que nos permita encontrar os seus, mas você pode escrever para o contato acima.</p>
+
+    <h2>Relatos por e-mail</h2>
+    <p>“Relatar um problema” abre seu app de e-mail com um rascunho que contém a versão do app, a versão do Android e o idioma. O app não envia nada por conta própria: você lê o rascunho, altera-o e o envia se quiser. Recebemos então seu endereço de e-mail e o que você escreveu, por meio do nosso provedor de e-mail, a Proton. Eles são usados somente para tratar seu relato e responder a você, e são excluídos um ano após nossa última troca de mensagens, ou antes, mediante solicitação. Base legal: nosso legítimo interesse em responder a você e corrigir o app (RGPD, artigo 6.1.f).</p>
+
+    <h2>Permissões</h2>
+    <p>O Corydo declara as seguintes permissões:</p>
+    <ul>
+      <li>internet e estado da rede, para os anúncios, a compra do passe e os relatórios de erro, se você concordou com eles;</li>
+      <li>notificações, para os lembretes de manutenção que você ativa;</li>
+      <li>inicialização do celular, para reagendar esses lembretes após uma reinicialização;</li>
+      <li>ID de publicidade, medição de anúncios e tópicos de anúncios do Android, adicionados pelo componente de publicidade do Google;</li>
+      <li>bloqueio de ativação (wake lock) e serviço em primeiro plano, para as tarefas em segundo plano desse componente;</li>
+      <li>faturamento do Google Play, para a compra do passe.</li>
+    </ul>
+    <p>Os lembretes são calculados no celular, sem nenhuma conexão. As fotos são escolhidas ou tiradas nas telas do próprio Android, sem nenhuma permissão.</p>
+
+    <h2>Google Play</h2>
+    <p>O Corydo é distribuído pelo Google Play. O Google pode tratar dados relacionados aos downloads e ao uso dos serviços dele segundo a própria <a href="https://policies.google.com/privacy">política de privacidade</a>. O Google também pode fornecer ao responsável pela publicação estatísticas anônimas e agregadas (número de instalações, falhas); elas são coletadas pelo Google, não pelo app.</p>
+
+    <h2>Crianças</h2>
+    <p>O Corydo não é direcionado a crianças e não pede nenhuma informação pessoal. Os relatórios de erro opcionais não contêm nenhum dado que possa identificar um usuário. Os anúncios são fornecidos pelo Google de acordo com as escolhas descritas acima.</p>
+
+    <h2>Alterações</h2>
+    <p>Se esta política mudar, a nova versão será publicada nesta página com a data de atualização.</p>
   </section>
 </main>
 </body>
